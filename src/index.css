@@ -233,7 +233,7 @@ h1 {
 .link-card {
   position: relative;
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   min-height: 78px;
   gap: 14px;
   padding: 13px 15px;
